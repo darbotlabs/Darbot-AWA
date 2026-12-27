@@ -5,6 +5,10 @@ A fork inspired by [The Agentics](https://github.com/githubnext/agentics) - a fa
 > [!CAUTION]
 > **Research Tool Warning**: This is a research demonstrator and experimental tool. These workflows are samples only and should be used with caution. While executed within GitHub Actions in a relatively sandboxed environment, they operate with network access and require careful configuration. Always review and test workflows thoroughly before deployment in production environments.
 
+## 📖 Documentation
+
+Start with the [documentation landing page](docs/README.md) for verified setup, quick start, architecture, configuration, workflow reference, and troubleshooting. A [static HTML fallback preview](docs/index.html) is also available because this repository does not currently configure a documentation renderer.
+
 ## 🔗 Darbot Framework Integration
 
 This repository represents workflows that will be integrated into the **darbot framework** - an intelligent automation platform for development workflows. The darbot framework aims to provide robust, production-ready implementations of these agentic workflow patterns with enhanced security, monitoring, and enterprise features.
